@@ -4,7 +4,7 @@
 - Request body (`POST`): 
 ```json
 {
-    "reboot": ["BBB:10.1.3.121:BBB-SIMAR-Mini-05"]
+    "reboot": ["BBB:10.1.3.121:BBB-SIMAR-Mini-05"],
     "delete": ["BBB:10.1.3.121:BBB-SIMAR-Mini-05"]
 }
 ```
