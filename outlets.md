@@ -8,7 +8,9 @@
 {"outlets":[0,0,0,0,0,0,0,0]}
 ```
 - Return body (`POST`):
-`OK`
+```
+OK
+```
 - Return body (`GET`):
 ```json
 {"outlets":[0,0,0,0,0,0,0,0]}
