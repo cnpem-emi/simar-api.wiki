@@ -8,7 +8,10 @@
     "delete": ["BBB:10.1.3.121:BBB-SIMAR-Mini-05"]
 }
 ```
-- Return body (`POST`): `OK`
+- Return body (`POST`):
+```
+OK
+```
 - Return body (`GET`): 
 ```json
 {
