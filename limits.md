@@ -1,5 +1,5 @@
-- Changes limits for given PVs
-- Request type: `POST`
+- Changes limits for given PVs or deletes all of them for the given user
+- Request type: `POST`, `DELETE`
 - Authorization: Bearer (MSAD Token)
 - Request body: 
 ```json
