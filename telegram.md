@@ -5,5 +5,5 @@
 ```json
 { "id": 23123321231}
 ```
-- Return body (POST): Telegram API response
-- Return body (DELETE): OK
+- Return body (`POST`): Telegram API response
+- Return body (`DELETE`): ```OK```
